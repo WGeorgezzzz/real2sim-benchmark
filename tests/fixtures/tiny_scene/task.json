@@ -1,0 +1,12 @@
+{
+  "task_id": "tiny_scene_v0",
+  "visible_dir": "visible",
+  "hidden_dir": "reference",
+  "tracks": [
+    "photo"
+  ],
+  "photo": {
+    "reference_dir": "reference",
+    "prediction_dir": "photo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "real2sim-benchmark/result/0.1",
+  "task_id": "tiny_scene_v0",
+  "method": "fixture",
+  "tracks": {
+    "photo": {
+      "reference_count": 2,
+      "covered_count": 2,
+      "missing": [],
+      "frames": [
+        {
+          "frame": "frame_000.png",
+          "psnr_db": 26.905515483988136,
+          "ssim": 0.9511225819587708
+        },
+        {
+          "frame": "frame_001.png",
+          "psnr_db": 27.344570931813927,
+          "ssim": 0.9546484351158142
+        }
+      ],
+      "psnr_db": {
+        "count": 2,
+        "mean": 27.12504320790103,
+        "median": 27.12504320790103,
+        "min": 26.905515483988136,
+        "max": 27.344570931813927
+      },
+      "ssim": {
+        "count": 2,
+        "mean": 0.9528855085372925,
+        "median": 0.9528855085372925,
+        "min": 0.9511225819587708,
+        "max": 0.9546484351158142
+      },
+      "status": "PASS"
+    }
+  },
+  "status": "PASS"
+}
