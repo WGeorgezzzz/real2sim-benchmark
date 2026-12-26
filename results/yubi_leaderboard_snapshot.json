@@ -1,0 +1,19 @@
+{
+  "schema": "real2sim-benchmark/external-reference/0.1",
+  "benchmark": "YUBI-Real2Sim",
+  "source": "https://research.airoa.io/publications/yubi-real2sim/",
+  "status": "EXTERNAL_REFERENCE_NOT_RERUN",
+  "scenes": 3,
+  "tasks": 3,
+  "policies_per_task": 2,
+  "published_reference": {
+    "clean_policy_ranking_agreement": "8/9",
+    "30_percent_capture_frame_drop": "6/9",
+    "real_trials_per_policy": 20,
+    "sim_trials_per_policy": 80
+  },
+  "notes": [
+    "YUBI is the recommended wrist-camera track for the first local release.",
+    "The public policy weights and scene assets require accepting their Hugging Face terms."
+  ]
+}

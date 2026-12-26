@@ -1,0 +1,19 @@
+{
+  "schema": "real2sim-benchmark/external-reference/0.1",
+  "benchmark": "Momentum Real2Sim",
+  "source": "https://www.real2sim.bot/",
+  "status": "EXTERNAL_REFERENCE_NOT_RERUN",
+  "episodes": 10,
+  "published_reference": {
+    "best_model": "Claude Fable 5.2 + RoboSimStudio",
+    "combined": 0.605,
+    "visual_fidelity": 0.656,
+    "open_loop_replay": "20/20",
+    "all_models_open_loop": "38/70 with RoboSimStudio"
+  },
+  "notes": [
+    "The published score uses four equally weighted components.",
+    "The public benchmark says policy closed-loop results were not isolated with a known-good-scene control.",
+    "This is a leaderboard reference, not a local rerun."
+  ]
+}
