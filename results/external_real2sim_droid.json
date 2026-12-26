@@ -1,0 +1,21 @@
+{
+  "schema": "real2sim-benchmark/external-reference/0.1",
+  "method": "Pro2004-a11/real2sim-droid",
+  "source": "https://github.com/Pro2004-a11/real2sim-droid",
+  "status": "EXTERNAL_REFERENCE_NOT_RERUN",
+  "episodes": 2,
+  "reported_metrics": {
+    "iris_robot_mask_iou_exterior_cam2_median": 0.92,
+    "gupta_robot_mask_iou_exterior_cam2_median": 0.76,
+    "iris_physical_grasp_held_closed_steps": 1.0,
+    "gupta_physical_grasp_held_closed_steps": 1.0,
+    "iris_release_error_cm": 2.4,
+    "gupta_release_error_cm": 0.8,
+    "iris_cross_view_object_placement_median_cm": 4.0
+  },
+  "limitations": [
+    "The public README says proxy objects are boxes/cylinders/capsules with a hollow-bowl special case.",
+    "The public README says only two episodes are included.",
+    "These numbers are reported by the authors and were not recomputed by this repository."
+  ]
+}

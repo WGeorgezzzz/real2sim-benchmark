@@ -1,0 +1,23 @@
+{
+  "schema": "real2sim-benchmark/run/0.1",
+  "method": "Roboparty/Any2Sim Round3 frontier scene package",
+  "status": "NOT_SCORED",
+  "source_output": "D:/embodied/outputs/swarm-r2s-sim-1225/06_round3_gs_pbr_panda",
+  "reason": "The current Round3 delivery contains rendered showcase frames and physics/replay telemetry but does not include the paired source RGB/video frames, hidden held-out references, or a benchmark task manifest needed for an official photo/geometry score.",
+  "available_checks": {
+    "rooms": 4,
+    "entities": 84,
+    "visual_meshes": 104,
+    "collision_hulls": 827,
+    "visual_primitives": 0,
+    "panda_rollout_rooms": 2,
+    "rollout_frames_per_room": 480
+  },
+  "next_required_inputs": [
+    "source videos or calibrated RGB frames",
+    "camera intrinsics and extrinsics",
+    "hidden held-out frames",
+    "reference masks or depth for geometry scoring",
+    "recorded action and policy evaluation contract"
+  ]
+}
