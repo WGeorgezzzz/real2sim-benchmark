@@ -1,0 +1,25 @@
+{
+  "schema": "real2sim-benchmark/run/0.1",
+  "method": "Pro2004-a11/real2sim-droid",
+  "status": "PASS",
+  "dataset": "DROID IRIS+7dfa2da3+2023-05-11-14h-12m-38s",
+  "remote_host": "4090-48-1",
+  "repository_commit": "c16bf4f41f2ae13738208e6285bf45076811dc65",
+  "output_root": "/data/wqz/real2sim-benchmark-runs/pro2004-iris/repo/runs/IRIS+7dfa2da3+2023-05-11-14h-12m-38s",
+  "samples": {"steps":151,"cameras":3,"frame_period_ms":71.0},
+  "metrics": {
+    "robot_iou_median": {"ext1":0.31437812936477466,"ext2":0.9206687071764834},
+    "robot_iou_p05": {"ext1":0.1630247790140782,"ext2":0.8465862762752558},
+    "objects": {"ext1":8,"ext2":4,"matched":4,"median_xy_error_cm":4.048953080797178},
+    "fk_gate": {"passed":true,"pos_rms_mm":0.00001024950151470471,"pos_max_mm":0.0000185338238224123,"rot_rms_deg":0.00000159723065900779},
+    "physical_grasp": {"hold_fraction":1.0,"hold_median_cm":0.2099985604546546,"release_error_cm":2.3790398503610954,"track_median_deg":0.493841244906469,"track_max_deg":1.2517861056502784},
+    "counterfactual_5cm": {"hold_fraction":0.0,"hold_median_cm":24.29453068387112,"release_error_cm":24.286309581687767}
+  },
+  "artifacts": {
+    "metrics": "/data/wqz/real2sim-benchmark-runs/pro2004-iris/repo/runs/IRIS+7dfa2da3+2023-05-11-14h-12m-38s/compare/metrics.json",
+    "grasp": "/data/wqz/real2sim-benchmark-runs/pro2004-iris/repo/runs/IRIS+7dfa2da3+2023-05-11-14h-12m-38s/sim/grasp.json",
+    "counterfactual": "/data/wqz/real2sim-benchmark-runs/pro2004-iris/repo/runs/IRIS+7dfa2da3+2023-05-11-14h-12m-38s/cf_bowl_left_5cm/grasp.json"
+  },
+  "model_cache": "Depth Anything V2 Small and SAM2.1 Hiera Small downloaded through Contabo relay and run from offline local HF cache.",
+  "notes": ["This is a completed external baseline run.","Official photo PSNR/SSIM/LPIPS was not recomputed because the external method's compare metrics are robot-mask/object/replay oriented."]
+}
