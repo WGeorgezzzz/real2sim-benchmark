@@ -1,0 +1,14 @@
+{
+  "schema": "real2sim-benchmark/run/0.1",
+  "method": "Pro2004-a11/real2sim-droid",
+  "status": "BLOCKED",
+  "requested_episode": "IRIS+7dfa2da3+2023-05-11-14h-12m-38s",
+  "remote_host": "4090-48-1",
+  "gpu_available": "8x RTX 4090 49,140 MiB",
+  "attempts": [
+    {"command":"git clone https://github.com/Pro2004-a11/real2sim-droid repo","error":"curl 16 Error in the HTTP2 framing layer"},
+    {"command":"git -c http.version=HTTP/1.1 clone --depth=1 --branch main ...","error":"GitHub port 443 timeout after 130031 ms"}
+  ],
+  "metrics_paths": [],
+  "reason": "Remote GPU host could not fetch the public repository. No dependency, data, or baseline run was executed."
+}
