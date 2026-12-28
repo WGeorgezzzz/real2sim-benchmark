@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Real2SimResult",
+  "type": "object",
+  "required": [
+    "schema",
+    "task_id",
+    "method",
+    "profile",
+    "status",
+    "require_heldout",
+    "require_manifest",
+    "thresholds",
+    "schema_check",
+    "prediction_schema_check",
+    "leakage_check",
+    "manifest_check",
+    "tracks",
+    "failure_reasons"
+  ],
+  "properties": {
+    "schema": { "const": "real2sim-benchmark/result/1.0" },
+    "task_id": { "type": "string" },
+    "method": { "type": "string" },
+    "profile": { "type": "string" },
+    "status": { "enum": ["PASS", "PARTIAL", "FAIL", "NOT_SCORED"] },
+    "require_heldout": { "type": "boolean" },
+    "require_manifest": { "type": "boolean" },
+    "thresholds": { "type": "object" },
+    "schema_check": {
+      "type": "object",
+      "required": ["ok", "errors"],
+      "properties": {
+        "ok": { "type": "boolean" },
+        "errors": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "prediction_schema_check": {
+      "type": "object",
+      "required": ["ok", "errors"],
+      "properties": {
+        "ok": { "type": "boolean" },
+        "errors": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "leakage_check": {
+      "type": "object",
+      "required": [
+        "checked",
+        "ok",
+        "visible_count",
+        "hidden_count",
+        "duplicate_hashes",
+        "duplicate_relpaths",
+        "errors"
+      ]
+    },
+    "manifest_check": {
+      "type": "object",
+      "required": [
+        "present",
+        "required",
+        "checked_count",
+        "expected_count",
+        "ok",
+        "mismatches",
+        "unlisted_scored_files",
+        "errors"
+      ]
+    },
+    "tracks": { "type": "object" },
+    "failure_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

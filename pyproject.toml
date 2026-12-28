@@ -4,13 +4,29 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "real2sim-benchmark"
-version = "0.1.0"
+version = "1.0.0"
 description = "Gold-standard protocol and scorer for photo, video, geometry, replay, and policy evaluation of Real2Sim systems"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.24", "Pillow>=10.0"]
+dependencies = [
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "scipy>=1.10",
+    "jsonschema>=4.18",
+    "scikit-image>=0.22",
+]
 
 [project.optional-dependencies]
-full = ["scikit-image>=0.22", "pytest>=8.0"]
+geometry = ["trimesh>=4.0"]
+physics = ["mujoco>=3.0"]
+lpips = ["torch>=2.0", "lpips>=0.1.4"]
+full = [
+    "scikit-image>=0.22",
+    "scipy>=1.10",
+    "jsonschema>=4.18",
+    "trimesh>=4.0",
+    "mujoco>=3.0",
+    "pytest>=8.0",
+]
 
 [project.scripts]
 r2s-score = "real2sim_benchmark.cli:main"

@@ -1,1 +1,14 @@
-{"task_id": "tiny_scene_v0", "method": "fixture"}
+{
+  "task_id": "tiny_scene_v0",
+  "method": "fixture",
+  "files": [
+    {
+      "path": "photo/frame_000.png",
+      "sha256": "47f97f9fe4b38d728a32ff783ae55be8273a8ddd7d0a1db3877f1c30aa0a7226"
+    },
+    {
+      "path": "photo/frame_001.png",
+      "sha256": "196ed221909b948ced5f8bac63ed743191e966e1d322d3925a136b19d881b1e0"
+    }
+  ]
+}

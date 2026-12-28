@@ -1,1 +1,49 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"Real2SimTask","type":"object","required":["task_id","visible_dir","hidden_dir","tracks"],"properties":{"task_id":{"type":"string"},"visible_dir":{"type":"string"},"hidden_dir":{"type":"string"},"tracks":{"type":"array","items":{"enum":["photo","geometry","replay","policy"]}},"license":{"type":"object"},"thresholds":{"type":"object"}}}
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Real2SimTask",
+  "type": "object",
+  "required": ["task_id", "visible_dir", "hidden_dir", "tracks"],
+  "properties": {
+    "task_id": { "type": "string", "minLength": 1 },
+    "schema_version": { "type": "string" },
+    "description": { "type": "string" },
+    "suite": { "type": "string" },
+    "difficulty": { "type": "string" },
+    "embodiment": { "type": "string" },
+    "visible_dir": { "type": "string", "minLength": 1 },
+    "hidden_dir": { "type": "string", "minLength": 1 },
+    "tracks": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["photo", "geometry", "replay", "policy"] }
+    },
+    "threshold_profile": {
+      "type": "string",
+      "enum": [
+        "gold_v1",
+        "strict_photo",
+        "embodied_replay",
+        "embodiment_free",
+        "diagnostic_only"
+      ]
+    },
+    "require_heldout": { "type": "boolean" },
+    "require_manifest": { "type": "boolean" },
+    "require_lpips": { "type": "boolean" },
+    "license": { "type": "object" },
+    "thresholds": { "type": "object" },
+    "photo": { "type": "object" },
+    "geometry": {
+      "type": "object",
+      "properties": {
+        "max_depth_m": { "type": "number", "exclusiveMinimum": 0 }
+      },
+      "additionalProperties": true
+    },
+    "replay": { "type": "object" },
+    "policy": { "type": "object" },
+    "metadata": { "type": "object" }
+  },
+  "additionalProperties": true
+}

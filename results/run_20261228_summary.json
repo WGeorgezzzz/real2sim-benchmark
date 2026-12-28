@@ -1,0 +1,74 @@
+{
+  "schema": "real2sim-benchmark/summary/0.2",
+  "date_utc8": "2026-12-28",
+  "audit_passed": true,
+  "anomalies": [],
+  "local_tests": {
+    "real2sim_benchmark": "7/7 passed",
+    "any2sim": "17/17 passed"
+  },
+  "same_episode_droid_iris": {
+    "episode_id": "IRIS+7dfa2da3+2023-05-11-14h-12m-38s",
+    "pro2004_real2sim_droid": {
+      "commit": "c16bf4f41f2ae13738208e6285bf45076811dc65",
+      "unit_tests": "37/37 passed",
+      "heldout_frames": "93/93",
+      "visible_frames": "360/360",
+      "manifest_sha256": "1360/1360 ok",
+      "photo_heldout_psnr_db": 7.3491,
+      "photo_heldout_ssim": 0.4544,
+      "photo_visible_psnr_db": 7.363,
+      "photo_visible_ssim": 0.4543,
+      "ext1_heldout_psnr_db": 8.1161,
+      "ext1_heldout_ssim": 0.4768,
+      "ext2_heldout_psnr_db": 7.1515,
+      "ext2_heldout_ssim": 0.4702,
+      "wrist_heldout_psnr_db": 6.7798,
+      "wrist_heldout_ssim": 0.4161,
+      "robot_iou_median_ext1": 0.3144,
+      "robot_iou_median_ext2": 0.9207,
+      "cross_view_matched": "4/8",
+      "cross_view_median_xy_cm": 4.05,
+      "grasp_hold_frac": 1.0,
+      "release_err_cm": 2.38,
+      "counterfactual_5cm_hold_frac": 0.0,
+      "benchmark_status": "PARTIAL"
+    },
+    "any2sim_v2": {
+      "commit": "084b7b1 + local fixes 20261228",
+      "unit_tests": "17/17 passed",
+      "heldout_frames": "15/15",
+      "visible_frames": "4/4",
+      "manifest_sha256": "20/20 ok",
+      "photo_heldout_psnr_db": 6.0625,
+      "photo_visible_psnr_db": 6.6318,
+      "ext1_0000_psnr_ssim": [6.738, 0.4666],
+      "ext1_0070_psnr_ssim": [6.783, 0.4715],
+      "ext2_0000_psnr_ssim": [6.453, 0.4339],
+      "ext2_0070_psnr_ssim": [6.613, 0.4546],
+      "wrist_0000_psnr_ssim": [4.598, 0.3026],
+      "reconstructed_entities": 6,
+      "probes_passed": "5/6 (force_lift_and_20cm_move=False)",
+      "max_presettle_shift_mm": 298.396,
+      "max_presettle_tilt_deg": 68.36,
+      "primary_cause": "table_z defaulted to 0.0 and pro2004 depth uses .npz instead of depth/<cam>/<step>.npy",
+      "benchmark_status": "PARTIAL"
+    }
+  },
+  "any2sim_hf_eval_fixed": {
+    "single_photo": {"gate_ok": false, "probes": "5/6", "primary_union_iou": 0.378, "heldout_status": "NOT_APPLICABLE", "psnr_db": 7.941, "ssim": 0.2701},
+    "tum_desk": {"gate_ok": false, "probes": "5/6", "primary_union_iou": 0.4257, "mean_input_union_iou": 0.4543, "min_input_union_iou": 0.3424, "heldout_status": "FAIL", "heldout_views": 3, "heldout_mean_object_ious": [0.248, 0.2355, 0.2336], "heldout_union_ious": [0.2634, 0.421, 0.1782], "heldout_psnr_ssim": [[10.506, 0.3479], [8.668, 0.3119], [8.732, 0.3637]]},
+    "scanark_native": {"gate_ok": true, "probes": "6/6", "primary_union_iou": 0.772, "min_input_union_iou": 0.641, "heldout_status": "NOT_APPLICABLE", "front_psnr_ssim": [31.109, 0.98], "angle_psnr_ssim": [31.712, 0.9789]},
+    "workcell_multiview": {"gate_ok": true, "probes": "6/6", "primary_union_iou": 0.7982, "min_input_union_iou": 0.5053, "heldout_status": "NOT_APPLICABLE", "cam_high_psnr_ssim": [13.051, 0.8235], "cam_left_wrist_psnr_ssim": [7.185, 0.6078], "cam_right_wrist_psnr_ssim": [7.123, 0.5671]}
+  },
+  "external_projects_matrix": {
+    "real2sim_anything": {"commit": "f6bd385", "server": "5090D-3 GPU 1", "tests": "198/198 passed", "microwave": "success (169/169, 0->50.28 deg)", "bottle": "success (351/351, 87.552/129.984 mL = 67.36%)", "r2s_status": "NOT_SCORED"},
+    "real2simlab": {"commit": "2cebe83", "server": "5090-12", "tests": "1485 passed / 101 skipped / 0 failed (1586 collected)", "demo": "oracle=1.000, scripted-agent=0.926, constant_velocity=0.536, static=0.000", "iris_static": "3/3 scored, skill=0.000"},
+    "agentic_real2sim": {"commit": "880389b", "server": "4090-48-1 GPU 4", "status": "BASE_ENV_VERIFIED_BLOCKED_WEIGHTS", "imports": "droid_sim 15/15 OK"},
+    "yubi_real2sim": {"commit": "c1d5d41", "server": "5090-12 GPU 0", "status": "CI_PARTIAL_PASS_BLOCKED_TOOLCHAIN_AND_HF_GATE", "ci_tests": "144 passed / 9 failed / 1 skipped (154)", "dry_run_bytes": 13618217352},
+    "real2gym": {"commit": "d47c383", "tests": "13/13 passed", "status": "VALIDATORS_ONLY"},
+    "phystwin": {"commit": "81c7187", "status": "NOT_SCORED", "compile": "6/6 core scripts OK"},
+    "real2sim_eval": {"commit": "8bd7091", "status": "NOT_SCORED", "compile": "3/3 core scripts OK"},
+    "scalable_real2sim": {"commit": "a8e4d97", "status": "NOT_SCORED", "compile": "5/5 core scripts OK"}
+  }
+}
